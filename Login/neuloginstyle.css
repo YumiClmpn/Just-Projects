@@ -1,0 +1,45 @@
+body {
+    background-color: #cde1f4;
+    font-family: 'Montserrat', sans-serif;
+  }
+  
+  .login-container {
+    width: 300px;
+    margin: 80px auto;
+    padding: 30px;
+    border-radius: 32px;
+    background: #cde1f4;
+    box-shadow:  10px 10px 20px #a4b4c3,
+                -10px -10px 20px #f6ffff;
+  }
+  
+  h1 {
+    text-align: center;
+  }
+  
+  input[type="text"],
+  input[type="password"] {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  input[type="submit"] {
+    width: 100%;
+    background-color: #cde1f4;
+    color: #1a1a1a ;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 10px;
+    box-shadow:  7px 7px 14px #a4b4c3,
+               -7px -7px 14px #f6ffff;
+    cursor: pointer;
+  }
+  
+  input[type="submit"]:hover {
+    background-color: #6195b5; 
+  }
